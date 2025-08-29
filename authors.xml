@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gimp-authors SYSTEM "authors.dtd">
+
+<!-- This file is supposed to list all Rimage authors and contributors.       -->
+<!-- It's in XML format so that it can easily be used for the About dialog. -->
+
+<!-- When changing this file, please keep the alphabetical order.           -->
+
+<gimp-authors xmlns="http://purl.org/dc/elements/1.1/">
+
+  <creator role="author" last-active="3.0">Rajnikant Dhar Dwivedi</creator>
+
+</gimp-authors>

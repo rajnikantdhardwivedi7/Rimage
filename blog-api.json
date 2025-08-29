@@ -1,0 +1,29 @@
+{
+  "posts": [
+    {
+      "title": "Building Rimage: A Modern Image Editor",
+      "url": "https://rajnikantdhardwivedi-mu.vercel.app/blog/building-rimage",
+      "date": "2024-01-15"
+    },
+    {
+      "title": "The Future of Open Source Image Editing",
+      "url": "https://rajnikantdhardwivedi-mu.vercel.app/blog/future-open-source",
+      "date": "2024-01-10"
+    },
+    {
+      "title": "Why I Created Rimage",
+      "url": "https://rajnikantdhardwivedi-mu.vercel.app/blog/why-rimage",
+      "date": "2024-01-05"
+    },
+    {
+      "title": "Getting Started with Rimage",
+      "url": "https://rajnikantdhardwivedi-mu.vercel.app/blog/getting-started",
+      "date": "2024-01-01"
+    },
+    {
+      "title": "Advanced Features in Rimage",
+      "url": "https://rajnikantdhardwivedi-mu.vercel.app/blog/advanced-features",
+      "date": "2023-12-28"
+    }
+  ]
+}
